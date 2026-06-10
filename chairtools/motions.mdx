@@ -1,0 +1,93 @@
+---
+title: "Managing Committee Motions in MUN Chair Tools"
+sidebarTitle: "Motions"
+description: "Add, pass, fail, edit, and delete motions on the committee board. Supports Open Committee, Round Robin, Unmoderated Caucus, Moderated Caucus, and custom motions."
+---
+
+The motions board is the heart of Chair Tools. Every motion proposed during your committee session appears here as a card showing the proposing country, the motion text, and the topic. Chairs can pass or fail each motion in real time, and the board keeps a running log of the entire session so nothing gets lost.
+
+## Adding a Motion
+
+<Steps>
+  <Step title="Open the Add a Motion dialog">
+    Click the **+** button in the top bar.
+  </Step>
+  <Step title="Select the proposing country">
+    Choose the delegate's country from the dropdown menu. Make sure you've added countries via **⚙ Settings** first — the dropdown will be empty otherwise.
+  </Step>
+  <Step title="Enter a topic">
+    Type a topic in the **Topic** field. If you leave it blank, the topic defaults to **"Solutions"** automatically.
+  </Step>
+  <Step title="Choose the motion type">
+    Click one of the motion type buttons. For timed motions, a follow-up dialog will ask for the duration.
+  </Step>
+</Steps>
+
+## Motion Types
+
+<Tabs>
+  <Tab title="Open Committee">
+    Click **Open Committee** to add an untimed motion that opens the committee for general debate. No duration is required — the motion is added immediately and no timer is started when it is passed.
+  </Tab>
+  <Tab title="Round Robin">
+    Click **Round Robin** to open the duration picker. Each delegate speaks in turn for a fixed length of time.
+
+    | Option         | Duration       |
+    | -------------- | -------------- |
+    | 30 seconds     | 30 s           |
+    | 45 seconds     | 45 s           |
+    | 1 minute       | 60 s           |
+    | 90 seconds     | 90 s           |
+    | Custom         | Enter any value in seconds |
+
+    When the motion is passed, the timer opens automatically and counts down for the chosen duration.
+  </Tab>
+  <Tab title="Unmoderated Caucus">
+    Click **Unmoderated Caucus** to open the duration picker. Delegates leave their seats for informal discussion during this time.
+
+    | Option     | Duration  |
+    | ---------- | --------- |
+    | 3 minutes  | 180 s     |
+    | 5 minutes  | 300 s     |
+    | 7 minutes  | 420 s     |
+    | 10 minutes | 600 s     |
+    | 15 minutes | 900 s     |
+    | 20 minutes | 1,200 s   |
+    | 30 minutes | 1,800 s   |
+    | Custom     | Enter any value in minutes |
+
+    When passed, the timer opens automatically and counts down for the chosen duration.
+  </Tab>
+  <Tab title="Moderated Caucus">
+    Click **Moderated Caucus** to open the details dialog. A moderated caucus gives individual delegates a set speaking time within a structured, chair-managed list.
+
+    You must enter two values:
+    - **Total Minutes** — the overall length of the caucus.
+    - **Speaking Seconds** — how many seconds each individual delegate may speak per turn.
+
+    When the motion is passed, the timer opens and counts down for the individual speaking time.
+  </Tab>
+  <Tab title="Custom">
+    In the **Add a Motion** dialog, type any text into the **Custom Motion** field and click **Add Custom Motion**. The proposing country is taken from the country dropdown. No timer is associated with custom motions.
+  </Tab>
+</Tabs>
+
+## Passing and Failing Motions
+
+Each motion card displays two action buttons on the right:
+
+- **✅ (Pass)** — marks the motion as passed, turns the card background **green**, and if the motion has a non-zero timer value, opens the timer dialog and starts the countdown automatically.
+- **❌ (Fail)** — marks the motion as failed and turns the card background **red**.
+
+Once a motion is passed or failed, the corresponding button is removed and replaced with a smaller indicator, preventing accidental double-clicking.
+
+## Editing and Deleting
+
+Two utility buttons appear at the bottom-right corner of every motion card:
+
+- **✏ (Edit)** — opens an inline editing popup where you can modify the motion text, then click **Submit** to save your changes.
+- **X (Delete)** — removes the motion from the board entirely. This action cannot be undone.
+
+<Note>
+  Motions remain visible on the board after being passed or failed. This gives the chair a continuous log of everything that has happened during the session without needing a separate notes document.
+</Note>

@@ -1,0 +1,89 @@
+{
+  "projectType": "saas",
+  "projectName": "LBSS Model UN",
+  "projectDescription": "The official website for Lake Braddock Secondary School's Model United Nations club (LBSSMUN), covering the club's high school and middle school programs, the LBMUN I conference, and a built-in chair tools utility for running committee sessions.",
+  "theme": "almond",
+  "primaryColor": "#5a2d88",
+  "lightColor": "#fcc81d",
+  "darkColor": "#3a1c5c",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "About the Club",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "introduction",
+              "club/high-school",
+              "club/middle-school"
+            ]
+          },
+          {
+            "group": "Club Resources",
+            "pages": [
+              "club/secretariat",
+              "club/calendar",
+              "club/resources",
+              "club/contact"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "LBMUN I Conference",
+        "groups": [
+          {
+            "group": "Conference Overview",
+            "pages": [
+              "conference/overview",
+              "conference/committees",
+              "conference/schedule"
+            ]
+          },
+          {
+            "group": "Attending",
+            "pages": [
+              "conference/delegates",
+              "conference/policies",
+              "conference/location"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Chair Tools",
+        "groups": [
+          {
+            "group": "MUN Chair Tools",
+            "pages": [
+              "chairtools/overview",
+              "chairtools/motions",
+              "chairtools/timer",
+              "chairtools/countries",
+              "chairtools/save-import"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Separate High School and Middle School MUN club programs at Lake Braddock Secondary School",
+    "LBMUN I — the school's first Model UN conference with committees, schedule, and delegate info",
+    "Full secretariat roster with contact information for both HS and MS leadership",
+    "Club calendar with meeting times and upcoming events",
+    "MUN Chair Tools — a browser-based utility for managing motions, speakers, and timers during committee sessions",
+    "Club charter and learning resources including introductory video",
+    "Interest form integration for prospective members"
+  ],
+  "publicApiSurface": [
+    "Chair Tools: addMotion(motionText, motionCountry, time) — add a motion to the committee board",
+    "Chair Tools: setTimer(timeInputSet) — set the countdown timer for a motion",
+    "Chair Tools: startTimer() / pauseTimer() / resetTimer() / endTimer() — control the committee timer",
+    "Chair Tools: addIRLCountry() — add a real-world country from the built-in list to the committee roster",
+    "Chair Tools: addCustomCountry() — add a custom country name to the committee roster",
+    "Chair Tools: save() / importMotions() — serialize and restore committee session state",
+    "Chair Tools: Motion types: Open Committee, Round Robin (30s/45s/60s/90s/custom), Unmoderated Caucus, Moderated Caucus, Custom"
+  ]
+}
