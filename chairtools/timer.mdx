@@ -10,22 +10,22 @@ MUN Chair Tools includes a visual circular countdown timer rendered as an SVG ri
 
 The timer dialog exposes four control buttons displayed in the lower portion of the circular timer face.
 
-| Button | Action                                                  |
-| ------ | ------------------------------------------------------- |
-| **⏯**  | Start the timer if paused; pause the timer if running   |
-| **🔄**  | Reset the countdown back to the original set duration   |
-| **⏹**  | Stop the timer and display **"Time's Up!"**              |
-| **➕**  | Add **10 seconds** to the current remaining time        |
+| Button | Action                                                                        |
+| ------ | ----------------------------------------------------------------------------- |
+| **🔄**  | Reset the countdown back to the original set duration                         |
+| **⏯**  | Start the timer if paused; pause the timer if running                         |
+| **⏹**  | Reset the timer, then display **"Time's Up!"** with the ring set to red       |
+| **➕**  | Add **10 seconds** to the current remaining time                              |
 
 ## Color Indicators
 
 The ring color changes automatically as the countdown approaches zero, providing a clear visual warning without requiring the chair to watch the numbers.
 
-| Color      | Condition                                  |
-| ---------- | ------------------------------------------ |
-| 🟢 Green   | More than 10 seconds remaining             |
-| 🟠 Orange  | 10 seconds or fewer remaining              |
-| 🔴 Red     | 5 seconds or fewer remaining; also shown when time expires |
+| Color      | Condition                                                   |
+| ---------- | ----------------------------------------------------------- |
+| 🟢 Green   | More than 10 seconds remaining                              |
+| 🟠 Orange  | 10 seconds or fewer **and** more than 5 seconds remaining  |
+| 🔴 Red     | 5 seconds or fewer remaining; also shown when time expires  |
 
 ## Setting a Custom Timer
 
